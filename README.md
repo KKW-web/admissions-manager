@@ -6,6 +6,7 @@
 
 ## 구성과 업데이트
 
+- `results/`: 수시 결과·입결 보기. 교사가 엑셀을 직접 열어 쓰는 페이지이며 학생 자료는 포함하지 않습니다.
 - `hosted/`: 온라인 운영 버전의 소스, 스키마, 테스트
 - `hosted-source.tar.gz`와 `hosted-source.sha256`: 학생 자료를 제외한 소스와 검증용 체크섬
 - `.github/workflows/hosted-sync.yml`: 소스 확인, 동기화, 회귀 검사
